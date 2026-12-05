@@ -437,9 +437,8 @@
 }
 
 /* ——— About ——— */
-.about__grid {
-  display: grid;
-  gap: 2.5rem;
+.about__copy {
+  margin-top: 0.25rem;
 }
 
 .about__copy p {
@@ -450,30 +449,6 @@
 
 .about__copy p:last-child {
   margin-bottom: 0;
-}
-
-.about__stats {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.25rem;
-  margin-top: 2rem;
-  padding-top: 1.75rem;
-  border-top: 1px solid var(--line);
-}
-
-.about__stat dt {
-  margin: 0 0 0.25rem;
-  font-family: var(--font-display);
-  font-weight: 800;
-  font-size: 1.75rem;
-  letter-spacing: -0.02em;
-  color: var(--azure-bright);
-}
-
-.about__stat dd {
-  margin: 0;
-  font-size: 0.92rem;
-  color: var(--steel);
 }
 
 /* ——— Services ——— */
@@ -647,11 +622,6 @@
       linear-gradient(180deg, rgba(7, 11, 20, 0.55) 0%, rgba(7, 11, 20, 0.88) 55%, #070b14 100%),
       radial-gradient(ellipse 70% 50% at 70% 20%, rgba(42, 125, 225, 0.2), transparent 60%),
       linear-gradient(160deg, #0c1a30 0%, #061018 100%);
-  }
-
-  .about__stats {
-    grid-template-columns: 1fr;
-    gap: 1rem;
   }
 
   .services__item {

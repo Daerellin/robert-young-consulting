@@ -167,10 +167,10 @@ export default function App() {
               </h1>
               <p className="hero__title">Manager, Infrastructure and Cloud Services</p>
               <p className="hero__lede">
-                Infrastructure and cloud services leader with 20+ years across healthcare, defense,
-                and government. Azure-focused compute and hybrid operations—turning complex
-                technical issues into practical decisions that improve reliability and reduce cost
-                without weakening security.
+                Infrastructure and cloud services leader with more than 20 years of experience
+                across healthcare, defense, and government. Azure-focused compute and hybrid
+                operations—turning complex technical issues into practical decisions that improve
+                reliability and reduce cost without weakening security.
               </p>
               <div className="hero__actions">
                 <a className="btn btn--primary" href={`mailto:${CONTACT_EMAIL}`}>
@@ -195,46 +195,29 @@ export default function App() {
                 leadership and operational governance.
               </p>
 
-              <div className="about__grid">
-                <div className="about__copy">
-                  <p>
-                    As Manager, Infrastructure &amp; Cloud Services at Rogers Behavioral Health, I
-                    lead a six-person cloud and network engineering team accountable for the
-                    reliability, security, lifecycle management, and modernization of Microsoft
-                    Azure and connected hybrid infrastructure that supports clinical and business
-                    operations.
-                  </p>
-                  <p>
-                    I own production stability and technical direction for Azure workloads—using
-                    telemetry, diagnostics, and capacity data to isolate root causes and drive
-                    vendors and internal teams to resolution. Earlier as Cloud Engineer II, I
-                    administered the Azure environment end-to-end, stood up Rapid7 vulnerability
-                    management and SIEM, led on-premises-to-cloud migrations, and delivered a cost
-                    program that cut annual operating expense by $220,000.
-                  </p>
-                  <p>
-                    Prior roles at General Dynamics IT (Fort Stewart Mission Training Complex) and
-                    ManTech built the foundation: cross-domain Windows Server and RHEL estates,
-                    RMF-aligned security, Cisco networking, PowerShell automation, ServiceNow CMDB,
-                    and a virtualization strategy that cut physical-server use by more than 50%
-                    while generating over $200,000 in annual savings.
-                  </p>
-                </div>
-
-                <dl className="about__stats">
-                  <div className="about__stat">
-                    <dt>20+</dt>
-                    <dd>Years of infrastructure &amp; technology leadership</dd>
-                  </div>
-                  <div className="about__stat">
-                    <dt>$420K+</dt>
-                    <dd>Cumulative documented annual savings</dd>
-                  </div>
-                  <div className="about__stat">
-                    <dt>6</dt>
-                    <dd>Person cloud &amp; network engineering team led today</dd>
-                  </div>
-                </dl>
+              <div className="about__copy">
+                <p>
+                  As Manager, Infrastructure &amp; Cloud Services at Rogers Behavioral Health, I
+                  lead a six-person cloud and network engineering team accountable for the
+                  reliability, security, lifecycle management, and modernization of Microsoft Azure
+                  and connected hybrid infrastructure that supports clinical and business
+                  operations.
+                </p>
+                <p>
+                  I own production stability and technical direction for Azure workloads—using
+                  telemetry, diagnostics, and capacity data to isolate root causes and drive
+                  vendors and internal teams to resolution. Earlier as Cloud Engineer II, I
+                  administered the Azure environment end-to-end, stood up Rapid7 vulnerability
+                  management and SIEM, led on-premises-to-cloud migrations, and delivered a cost
+                  program that cut annual operating expense by $220,000.
+                </p>
+                <p>
+                  Prior roles at General Dynamics IT (Fort Stewart Mission Training Complex) and
+                  ManTech built the foundation: cross-domain Windows Server and RHEL estates,
+                  RMF-aligned security, Cisco networking, PowerShell automation, ServiceNow CMDB,
+                  and a virtualization strategy that cut physical-server use by more than 50%
+                  while generating over $200,000 in annual savings.
+                </p>
               </div>
             </div>
           </section>
